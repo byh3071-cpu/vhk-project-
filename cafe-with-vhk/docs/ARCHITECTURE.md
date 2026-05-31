@@ -1,0 +1,17 @@
+# Architecture — cafe-with-vhk
+
+## 기술 스택
+Next.js + TypeScript + Tailwind CSS + shadcn/ui + Supabase + Vercel
+
+## 폴더 구조
+(프로젝트 구조를 여기에 작성)
+
+## 데이터 모델
+| 테이블 | 핵심 컬럼 | 설명 |
+|--------|----------|------|
+| **FILL** | | |
+
+## 외부 서비스
+| 서비스 | 용도 |
+|--------|------|
+| **FILL** | |
